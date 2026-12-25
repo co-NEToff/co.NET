@@ -1,0 +1,18 @@
+[package]
+name = "conet"
+version = "0.2.0"
+edition = "2021"
+authors = ["co.netoff@gmail.com"]
+description = "Co .NET - A free programming language for NET, OS and Browser targets"
+license = "MIT"
+repository = "https://github.com/co-NEToff/co.NET"
+keywords = ["compiler", "programming-language", "co-net", "transpiler"]
+categories = ["command-line-utilities", "compilers"]
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+thiserror = "1.0"
+
+[[bin]]
+name = "conet"
+path = "src/main.rs"
